@@ -15,9 +15,9 @@ Open `index.html` in a browser. The page uses Google Fonts when an internet conn
 - Registered partnership firm based in New Delhi, India.
 - GSTIN: `07AADFZ4150B1ZH`.
 
-## Before using the enquiry form
+## Enquiry form
 
-- Replace `YOUR_EMAIL_ADDRESS` in `script.js` with the business enquiry email. The form then opens a prefilled email draft; this static site does not send or store submissions.
+- The form opens a prefilled email draft to `ZZZPGMS@gmail.com`; this static site does not send or store submissions. Update the address in `script.js` if the business contact email changes.
 - Confirm business details and review service descriptions in `index.html`.
 
 ## Deployment

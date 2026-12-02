@@ -39,7 +39,7 @@ contactForm.addEventListener("submit", (event) => {
 
   if (contactEmail === "YOUR_EMAIL_ADDRESS") {
     formFeedback.textContent =
-      "The enquiry form is ready. Add your business email in script.js before publishing.";
+      "The enquiry form is not configured. Add the ZZZPlus business email in script.js before using it.";
     return;
   }
 

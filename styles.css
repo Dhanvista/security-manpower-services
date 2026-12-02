@@ -69,8 +69,8 @@ h1 span { color: var(--green-dark); }
 .visual-card-top { display: flex; align-items: center; gap: 8px; color: #b6c4ce; font-size: 8px; font-weight: 700; letter-spacing: .12em; }
 .status-pulse { width: 7px; height: 7px; border-radius: 50%; background: var(--green); box-shadow: 0 0 0 4px rgba(100, 201, 158, .13); }
 .live-label { margin-left: auto; padding: 5px 7px; border: 1px solid rgba(100, 201, 158, .3); border-radius: 20px; color: #9ce0bf; font-size: 7px; }
-.shield-illustration { display: grid; place-items: center; height: 238px; }
-.shield-illustration svg { height: 205px; filter: drop-shadow(0 13px 15px rgba(0,0,0,.15)); }
+.workforce-illustration { display: grid; place-items: center; height: 238px; }
+.workforce-illustration svg { height: 205px; filter: drop-shadow(0 13px 15px rgba(0,0,0,.15)); }
 .visual-card-bottom { display: flex; gap: 10px; align-items: center; padding-top: 13px; border-top: 1px solid rgba(255,255,255,.1); color: #f1f5f2; }
 .mini-avatar { width: 29px; height: 29px; display: grid; place-items: center; border-radius: 50%; background: #244a4a; color: #a4e7c7; font: 700 9px "Manrope", sans-serif; }
 .visual-card-bottom strong, .visual-card-bottom small { display: block; }
@@ -101,8 +101,9 @@ h2 { margin-bottom: 0; font-size: clamp(32px, 4vw, 45px); line-height: 1.2; lett
 .service-featured { background: #f2f7f1; border-color: #e0ebe0; }
 .service-icon { width: 43px; height: 43px; margin-bottom: 25px; display: grid; place-items: center; border-radius: 50%; background: #e4f2e8; color: var(--green-dark); }
 .service-icon svg { width: 22px; height: 22px; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+.icon-institution { background: #e4f2e8; color: var(--green-dark); }
 .icon-people { background: #edf0f7; color: #586994; }
-.icon-event { background: #f7eee2; color: #ae7a36; }
+.icon-facility { background: #f7eee2; color: #ae7a36; }
 .card-index { margin-bottom: 8px; color: #87918c; font-size: 8px; font-weight: 800; letter-spacing: .14em; }
 .service-card h3 { margin-bottom: 10px; font-size: 18px; letter-spacing: -.03em; }
 .service-card > p:not(.card-index) { margin-bottom: 22px; color: var(--muted); font-size: 11px; line-height: 1.8; }
@@ -130,6 +131,17 @@ h2 { margin-bottom: 0; font-size: clamp(32px, 4vw, 45px); line-height: 1.2; lett
 .step-number { width: 32px; height: 32px; margin-bottom: 18px; display: grid; place-items: center; border-radius: 50%; background: #e7f2e8; color: var(--green-dark); font: 700 10px "Manrope", sans-serif; }
 .approach-step h3 { margin-bottom: 9px; font-size: 15px; }
 .approach-step p { max-width: 290px; margin-bottom: 0; color: var(--muted); font-size: 11px; line-height: 1.8; }
+
+.registration-section { padding-block: 82px; background: #f0f3ed; }
+.registration-layout { display: grid; grid-template-columns: .8fr 1.2fr; align-items: center; gap: 58px; }
+.registration-heading .eyebrow { margin-bottom: 13px; }
+.registration-heading h2 { font-size: clamp(29px, 3vw, 38px); }
+.registration-heading > p:not(.eyebrow) { margin: 12px 0 0; color: var(--muted); font-size: 12px; line-height: 1.7; }
+.registration-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+.registration-card { min-height: 112px; padding: 18px; display: flex; flex-direction: column; justify-content: space-between; gap: 12px; border: 1px solid #e1e6df; background: rgba(255,255,255,.82); }
+.registration-card > span { color: #7e8a82; font-size: 8px; font-weight: 800; letter-spacing: .12em; }
+.registration-card strong { color: var(--ink); font: 700 12px/1.5 "Manrope", sans-serif; }
+.registration-gstin strong { font-size: 11px; letter-spacing: .03em; overflow-wrap: anywhere; }
 
 .contact-section { padding-block: 85px; background: #182b3d; color: #fff; }
 .contact-layout { display: grid; grid-template-columns: .85fr 1.15fr; align-items: center; gap: 100px; }
@@ -196,8 +208,8 @@ h2 { margin-bottom: 0; font-size: clamp(32px, 4vw, 45px); line-height: 1.2; lett
   .hero-visual { min-height: 365px; margin-top: 5px; }
   .orbit-one { width: 340px; height: 340px; }
   .orbit-two { width: 260px; height: 260px; }
-  .shield-illustration { height: 205px; }
-  .shield-illustration svg { height: 175px; }
+  .workforce-illustration { height: 205px; }
+  .workforce-illustration svg { height: 175px; }
   .tag-top { top: 46px; }
   .tag-bottom { bottom: 50px; }
   .visual-caption { bottom: 8px; }
@@ -216,6 +228,10 @@ h2 { margin-bottom: 0; font-size: clamp(32px, 4vw, 45px); line-height: 1.2; lett
   .approach-grid { grid-template-columns: 1fr; gap: 25px; }
   .approach-step { padding-top: 18px; }
   .step-number { margin-bottom: 13px; }
+  .registration-section { padding-block: 65px; }
+  .registration-layout { grid-template-columns: 1fr; gap: 25px; }
+  .registration-grid { grid-template-columns: 1fr; }
+  .registration-card { min-height: 80px; }
   .contact-section { padding-block: 68px; }
   .contact-form { padding: 22px 18px; }
   .footer-main { min-height: 0; padding-block: 28px; align-items: flex-start; flex-wrap: wrap; }

@@ -6,6 +6,14 @@ A responsive, dependency-free website for government and institutional manpower 
 
 https://dhanvista.github.io/security-manpower-services/
 
+## Pages
+
+- `index.html` — Home
+- `services.html` — Services
+- `sectors.html` — Who we serve
+- `approach.html` — Our approach
+- `contact.html` — Contact and enquiries
+
 ## Run locally
 
 Open `index.html` in a browser. The page uses Google Fonts when an internet connection is available and falls back to system fonts otherwise.
@@ -17,7 +25,7 @@ Open `index.html` in a browser. The page uses Google Fonts when an internet conn
 
 ## Enquiry form
 
-- The form opens a prefilled email draft to `ZZZPGMS@gmail.com`; this static site does not send or store submissions. Update the address in `script.js` if the business contact email changes.
+- The form opens a prefilled email draft to `Abhiks239@gmail.com`; this static site does not send or store submissions. Update the address in `script.js` if the business contact email changes.
 - Confirm business details and review service descriptions in `index.html`.
 
 ## Deployment

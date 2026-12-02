@@ -20,23 +20,25 @@ primaryNav.addEventListener("click", (event) => {
   }
 });
 
-contactForm.addEventListener("submit", (event) => {
-  event.preventDefault();
+if (contactForm) {
+  contactForm.addEventListener("submit", (event) => {
+    event.preventDefault();
 
-  if (!contactForm.reportValidity()) return;
+    if (!contactForm.reportValidity()) return;
 
-  const formData = new FormData(contactForm);
-  const subject = encodeURIComponent(`Service enquiry from ${formData.get("name")}`);
-  const body = encodeURIComponent(
-    [
-      `Name: ${formData.get("name")}`,
-      `Phone: ${formData.get("phone")}`,
-      `Service: ${formData.get("service")}`,
-      `Requirement: ${formData.get("message") || "Not specified"}`,
-    ].join("\n"),
-  );
-  const contactEmail = "ZZZPGMS@gmail.com";
+    const formData = new FormData(contactForm);
+    const subject = encodeURIComponent(`Service enquiry from ${formData.get("name")}`);
+    const body = encodeURIComponent(
+      [
+        `Name: ${formData.get("name")}`,
+        `Phone: ${formData.get("phone")}`,
+        `Service: ${formData.get("service")}`,
+        `Requirement: ${formData.get("message") || "Not specified"}`,
+      ].join("\n"),
+    );
+    const contactEmail = "Abhiks239@gmail.com";
 
-  window.location.href = `mailto:${contactEmail}?subject=${subject}&body=${body}`;
-  formFeedback.textContent = "Your email app is opening with the enquiry details.";
-});
+    window.location.href = `mailto:${contactEmail}?subject=${subject}&body=${body}`;
+    formFeedback.textContent = "Your email app is opening with the enquiry details.";
+  });
+}

@@ -1,32 +1,33 @@
-# ZZZPlus Global Manpower Services
+# Dhanvista Security | Professional Manpower Services, Delhi
 
-A responsive, dependency-free website for government and institutional manpower outsourcing.
+A creative, attractive 3D-look website for licensed security manpower services in Delhi NCR. PSARA Registered.
 
 ## Public site
 
 https://dhanvista.github.io/security-manpower-services/
 
+## Features
+
+- 🎨 Creative 3D design with glassmorphism, glow orbs, and floating elements
+- 📱 Fully responsive (Tailwind CSS)
+- 🛡️ 3D tilt cards for services with hover effects
+- 📞 WhatsApp integration for instant inquiries
+- 🇮🇳 Hindi + English content
+- 📄 PSARA license & compliance info
+
 ## Pages
 
-- `index.html` — Home
-- `services.html` — Services
-- `sectors.html` — Who we serve
-- `approach.html` — Our approach
-- `contact.html` — Contact and enquiries
+- `index.html` — Single-page creative site (Home, About, Services, License, Contact)
 
 ## Run locally
 
-Open `index.html` in a browser. The page uses Google Fonts when an internet connection is available and falls back to system fonts otherwise.
+Open `index.html` in a browser. Uses Tailwind CSS (CDN) and FontAwesome (CDN) — requires internet for icons/styles.
 
-## Business details
+## Contact
 
-- Registered partnership firm based in New Delhi, India.
-- GSTIN: `07AADFZ4150B1ZH`.
-
-## Enquiry form
-
-- The form opens a prefilled email draft to `Abhiks239@gmail.com`; this static site does not send or store submissions. Update the address in `script.js` if the business contact email changes.
-- Confirm business details and review service descriptions in `index.html`.
+- WhatsApp: +91 8527993213, +91 8076154354
+- Email: dhanvistasecurity@gmail.com
+- Location: Delhi NCR, India
 
 ## Deployment
 

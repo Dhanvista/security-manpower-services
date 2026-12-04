@@ -1,285 +1,748 @@
-<!doctype html>
+﻿<!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta
-      name="description"
-      content="ZZZPlus Global Manpower Services provides manpower outsourcing support for government and institutional requirements in New Delhi, India."
-    />
-    <meta name="theme-color" content="#101c2c" />
-    <title>ZZZPlus Global Manpower Services</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
-      rel="stylesheet"
-    />
-    <link rel="stylesheet" href="styles.css?v=3" />
-    <script src="script.js?v=4" defer></script>
-  </head>
-  <body>
-    <div class="blob blob-one"></div>
-    <div class="blob blob-two"></div>
-    <div class="blob blob-three"></div>
-    <header class="site-header">
-      <a class="brand" href="index.html#home" aria-label="ZZZPlus home">
-        <span class="brand-mark" aria-hidden="true">
-          <svg viewBox="0 0 40 40" fill="none">
-            <path d="M8 11h20L9 29h21" />
-            <path d="M31 8v9m-4.5-4.5h9" />
-          </svg>
-        </span>
-        <span class="brand-copy">
-          <strong>ZZZPLUS</strong>
-          <span>GLOBAL MANPOWER SERVICES</span>
-        </span>
-      </a>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dhanvista Security | Professional Manpower Services, Delhi</title>
+<meta name="description" content="Dhanvista Security Manpower Services - Licensed security guards, event security, corporate security & bouncers in Delhi. PSARA Registered.">
 
-      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
-        <span class="sr-only">Toggle navigation</span>
-        <span></span><span></span>
-      </button>
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        fontFamily: { sans: ['Inter', 'sans-serif'] },
+        colors: {
+          navy: '#1E3A8A',
+          red: '#DC2626',
+          amber: '#D97706',
+          emerald: '#16A34A',
+          slate: {
+            50: '#F8FAFC',
+            100: '#F1F5F9',
+            900: '#0F172A'
+          }
+        },
+        animation: {
+          'float': 'float 6s ease-in-out infinite',
+          'float-slow': 'float 10s ease-in-out infinite',
+          'pulse-glow': 'pulseGlow 6s infinite alternate',
+          'orb-move': 'orbMove 12s infinite alternate'
+        },
+        keyframes: {
+          float: {
+            '0%, 100%': { transform: 'translateY(0px) rotate(0deg)' },
+            '50%': { transform: 'translateY(-18px) rotate(2deg)' },
+          },
+          pulseGlow: {
+            '0%': { opacity: '0.3', transform: 'scale(1)' },
+            '100%': { opacity: '0.6', transform: 'scale(1.15)' },
+          },
+          orbMove: {
+            '0%': { transform: 'translate(0, 0)' },
+            '100%': { transform: 'translate(30px, -40px)' },
+          }
+        }
+      }
+    }
+  }
+</script>
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
 
-      <nav class="primary-nav" id="primary-nav" aria-label="Primary navigation">
-        <a href="index.html" aria-current="page">Home</a>
-        <a href="services.html">Services</a>
-        <a href="sectors.html">Who we serve</a>
-        <a href="approach.html">Our approach</a>
-        <a href="contact.html">Contact</a>
-        <a class="nav-cta" href="contact.html">Request a callback <span aria-hidden="true">↗</span></a>
-      </nav>
-    </header>
+<style>
+  ::-webkit-scrollbar { width: 8px; }
+  ::-webkit-scrollbar-track { background: #f1f5f9; }
+  ::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 4px; }
 
-    <main>
-      <section class="hero section-wrap" id="home">
-        <div class="hero-copy">
-          <p class="eyebrow"><span class="eyebrow-dot"></span> GOVERNMENT &amp; INSTITUTIONAL MANPOWER</p>
-          <h1>Reliable people.<br /><span>Ready for essential work.</span></h1>
-          <p class="hero-intro">
-            ZZZPlus Global Manpower Services is a New Delhi-based registered partnership firm
-            specializing in manpower outsourcing for government and institutional requirements.
+  .perspective-1200 { perspective: 1200px; }
+  .tilt-3d {
+    transform-style: preserve-3d;
+    transition: transform 0.05s linear;
+    will-change: transform;
+  }
+  .card-depth {
+    position: absolute; inset: 0;
+    border-radius: inherit;
+    transform: translateZ(-30px);
+    filter: blur(14px);
+    opacity: 0.35;
+    pointer-events: none;
+  }
+  .glass-3d {
+    background: rgba(255,255,255,0.88);
+    backdrop-filter: blur(24px);
+    border: 1px solid rgba(255,255,255,0.6);
+    box-shadow: 0 30px 60px -15px rgba(0,0,0,0.12);
+  }
+  .glass-dark {
+    background: rgba(30, 58, 138, 0.92);
+    backdrop-filter: blur(24px);
+    border: 1px solid rgba(255,255,255,0.12);
+    box-shadow: 0 30px 60px -15px rgba(30,58,138,0.5);
+  }
+  .glow-orbs {
+    position: fixed; top: 0; left: 0; width: 100%; height: 100%;
+    z-index: -1; overflow: hidden;
+  }
+  .orb {
+    position: absolute; border-radius: 50%; filter: blur(100px);
+    opacity: 0.35; animation: pulse-glow 7s infinite alternate;
+  }
+  .orb-1 { top: -10%; left: -10%; width: 400px; height: 400px; background: #1E3A8A; animation: orbMove 10s infinite alternate; }
+  .orb-2 { bottom: -10%; right: -10%; width: 320px; height: 320px; background: #DC2626; animation: orbMove 12s infinite alternate-reverse; }
+  .orb-3 { top: 35%; left: 40%; width: 200px; height: 200px; background: #D97706; animation: orbMove 14s infinite alternate; }
+
+  .shine {
+    position: absolute; top: 0; left: -120%; width: 100%; height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255,255,255,0.5), transparent);
+    transform: skewX(-25deg);
+    transition: left 0.7s;
+    pointer-events: none;
+  }
+  .has-shine:hover .shine { left: 120%; }
+
+  .text-gradient {
+    background: linear-gradient(135deg, #1E3A8A 0%, #DC2626 60%, #D97706 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  .btn-3d {
+    transform: translateZ(0);
+    transition: all 0.2s ease;
+    box-shadow: 0 10px 20px -5px rgba(0,0,0,0.15);
+  }
+  .btn-3d:hover {
+    transform: translateY(-3px) translateZ(20px);
+    box-shadow: 0 20px 40px -10px rgba(0,0,0,0.25);
+  }
+  .btn-3d:active {
+    transform: translateY(-1px) translateZ(10px);
+    box-shadow: 0 10px 20px -5px rgba(0,0,0,0.15);
+  }
+
+  .nav-link {
+    position: relative; transition: color 0.3s;
+  }
+  .nav-link::after {
+    content:''; position: absolute; bottom: -6px; left: 0;
+    width: 0; height: 3px; background: #DC2626;
+    transition: width 0.3s ease; border-radius: 2px;
+  }
+  .nav-link:hover::after { width: 100%; }
+
+  .cover-img {
+    width: 100%; height: 100%; object-fit: cover; object-position: center; display: block;
+  }
+  .img-wrapper { overflow: hidden; }
+</style>
+</head>
+<body class="bg-slate-50 text-slate-900 antialiased selection:bg-red/20 overflow-x-hidden">
+  <!-- Glow Orbs Background -->
+  <div class="glow-orbs">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+  </div>
+
+  <!-- Navigation -->
+  <nav class="fixed w-full z-50 glass-3d border-b border-white/60">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+        <div class="flex items-center gap-1.5 cursor-pointer" onclick="location.href='#home'">
+          <span class="text-red font-extrabold tracking-tight text-xl sm:text-2xl">DHANVISTA</span>
+          <span class="text-navy font-extrabold tracking-tight text-xl sm:text-2xl">SECURITY</span>
+        </div>
+
+        <div class="hidden md:flex items-center gap-7 text-sm font-medium text-slate-600">
+          <a href="#home" class="nav-link">Home</a>
+          <a href="#about" class="nav-link">About Us</a>
+          <a href="#services" class="nav-link">Services</a>
+          <a href="#license" class="nav-link">License & Compliance</a>
+          <a href="#contact" class="nav-link">Contact Us</a>
+        </div>
+
+        <div class="hidden md:flex items-center gap-3">
+          <a href="https://wa.me/918527993213" target="_blank" class="flex items-center gap-2 px-5 py-2.5 bg-emerald text-white text-sm font-semibold rounded-full hover:bg-green-600 shadow-xl hover:shadow-emerald/50 btn-3d">
+            <i class="fa-brands fa-whatsapp text-xs"></i> WhatsApp
+          </a>
+          <a href="#contact" class="btn-3d bg-navy text-white text-sm font-semibold px-6 py-2.5 rounded-xl">
+            Get Free Quote
+          </a>
+        </div>
+
+        <div class="md:hidden flex items-center">
+          <button id="mobileMenuBtn" class="text-slate-600 hover:text-navy">
+            <i class="fa-solid fa-bars text-xl"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <div id="mobileMenu" class="hidden md:hidden bg-white border-t border-slate-100">
+      <div class="px-4 py-4 space-y-2">
+        <a href="#home" class="block px-4 py-3 text-sm font-medium text-slate-600 hover:bg-slate-50 hover:text-navy rounded-xl transition">Home</a>
+        <a href="#about" class="block px-4 py-3 text-sm font-medium text-slate-600 hover:bg-slate-50 hover:text-navy rounded-xl transition">About Us</a>
+        <a href="#services" class="block px-4 py-3 text-sm font-medium text-slate-600 hover:bg-slate-50 hover:text-navy rounded-xl transition">Services</a>
+        <a href="#license" class="block px-4 py-3 text-sm font-medium text-slate-600 hover:bg-slate-50 hover:text-navy rounded-xl transition">License</a>
+        <a href="#contact" class="block px-4 py-3 text-sm font-medium text-slate-600 hover:bg-slate-50 hover:text-navy rounded-xl transition">Contact Us</a>
+        <a href="https://wa.me/918527993213" target="_blank" class="block px-4 py-4 bg-emerald text-white text-center text-sm font-semibold rounded-xl shadow-lg hover:bg-green-600 transition btn-3d">Chat on WhatsApp</a>
+        <a href="#contact" class="block px-4 py-4 bg-navy text-white text-center text-sm font-semibold rounded-xl mt-3 shadow-lg btn-3d">Get Free Quote</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="home" class="relative pt-36 pb-24 lg:pt-52 lg:pb-32 overflow-hidden">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-2 gap-14 items-center relative z-10">
+        
+        <div class="space-y-8">
+          <div class="inline-flex items-center gap-3 px-5 py-2 rounded-full bg-white/80 border border-white/60 backdrop-blur text-navy text-xs font-bold uppercase tracking-wider shadow-xl">
+            <i class="fa-solid fa-shield-halved text-red"></i>
+            PSARA Licensed • 24/7 Available • Verified Guards
+          </div>
+          
+          <h1 class="text-5xl md:text-6xl font-extrabold leading-tight text-navy">
+            Professional Security<br>
+            <span class="text-gradient">Manpower Services in Delhi</span>
+          </h1>
+          
+          <p class="text-lg text-slate-600 max-w-xl leading-relaxed">
+            Trained and verified security personnel for corporate offices, residential societies, events, malls, and industrial sites. Quick deployment across Delhi NCR.
           </p>
-          <div class="hero-actions">
-            <a class="button button-primary" href="#contact">Discuss staffing needs <span aria-hidden="true">↗</span></a>
-            <a class="text-link" href="#services">Explore services <span aria-hidden="true">↓</span></a>
+          
+          <div class="flex flex-col sm:flex-row gap-5 pt-8">
+            <a href="#contact" class="w-full sm:w-auto btn-3d bg-navy text-white text-center px-9 py-4.5 rounded-2xl font-bold text-lg">
+              <i class="fa-solid fa-file-contract"></i> Get Free Quote
+            </a>
+            <a href="https://wa.me/918527993213" target="_blank" class="w-full sm:w-auto btn-3d bg-emerald text-white text-center px-9 py-4.5 rounded-2xl font-bold text-lg flex items-center justify-center gap-2">
+              <i class="fa-brands fa-whatsapp"></i> Chat on WhatsApp
+            </a>
           </div>
-          <div class="hero-note">
-            <span class="note-icon" aria-hidden="true">✓</span>
-            <span>Registered partnership firm · New Delhi, India</span>
-          </div>
-        </div>
 
-        <div class="hero-visual" aria-label="Original illustration of an institutional workforce">
-          <div class="visual-orbit orbit-one"></div>
-          <div class="visual-orbit orbit-two"></div>
-          <div class="visual-grid"></div>
-          <div class="visual-card">
-            <div class="visual-card-top">
-              <span class="status-pulse"></span>
-              <span>WORKFORCE PLANNING</span>
-              <span class="live-label">ON SCOPE</span>
+          <div class="flex flex-wrap items-center gap-6 pt-10 text-sm text-slate-500">
+            <div class="flex items-center gap-2">
+              <div class="w-2 h-2 rounded-full bg-navy animate-pulse"></div>
+              <span>PSARA License</span>
             </div>
-            <img class="workforce-photo" src="assets/workforce-team.jpg" alt="A team of professionals representing workforce support across institutions." />
-            <div class="visual-card-bottom">
-              <span class="mini-avatar">ZZ</span>
-              <span><strong>Workforce support</strong><small>Matched to the agreed scope</small></span>
-              <span class="visual-arrow" aria-hidden="true">↗</span>
+            <div class="flex items-center gap-2">
+              <div class="w-2 h-2 rounded-full bg-emerald animate-pulse" style="animation-delay:0.2s"></div>
+              <span>Verified Guards</span>
+            </div>
+            <div class="flex items-center gap-2">
+              <div class="w-2 h-2 rounded-full bg-red animate-pulse" style="animation-delay:0.4s"></div>
+              <span>24/7 Support</span>
             </div>
           </div>
-          <div class="floating-tag tag-top"><span>01</span> GOVERNMENT</div>
-          <div class="floating-tag tag-bottom"><span>02</span> INSTITUTIONS</div>
-          <div class="visual-caption">People-led support for essential operations.</div>
         </div>
-      </section>
 
-      <section class="trust-strip" aria-label="Service principles">
-        <div class="trust-inner">
-          <span>BUILT FOR INSTITUTIONAL REQUIREMENTS</span>
-          <span class="trust-divider"></span>
-          <span><i>01</i> Scope-led planning</span>
-          <span><i>02</i> Role-based coordination</span>
-          <span><i>03</i> Clear communication</span>
+        <!-- Right: 3D Floating Security Elements -->
+        <div class="relative h-[560px] w-full flex items-center justify-center perspective-1200 group">
+          <div class="img-wrapper rounded-3xl overflow-hidden shadow-2xl border-4 border-white relative z-10">
+            <img src="https://images.unsplash.com/photo-1589023177326-05d2a0e0a9f7?w=900&q=80" 
+                 alt="Security Guard" 
+                 class="cover-img h-full w-full"
+                 onerror="this.src='https://placehold.co/900x900/png?text=Security+Guard&font=inter'">
+            <div class="absolute inset-0 bg-black/20"></div>
+            <div class="absolute bottom-6 left-6 text-white">
+              <span class="bg-red/90 backdrop-blur text-white px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider shadow-sm">Trained Personnel</span>
+              <h3 class="mt-2 text-xl font-bold">Delhi NCR Security</h3>
+            </div>
+          </div>
+
+          <div class="absolute w-48 h-64 bg-slate-100 border border-slate-200 rounded-2xl shadow-xl rotate-x-[20deg] rotate-y-[-15deg] translate-z-[-40px] top-[-20px] left-[-12%] animate-float">
+            <img src="https://images.unsplash.com/photo-1526431261361-1e31f02b922e?w=400&q=80" 
+                 alt="Security Team" class="cover-img h-full w-full rounded-xl" 
+                 onerror="this.src='https://placehold.co/400x500/png?text=Team&font=inter'">
+          </div>
+          <div class="absolute w-48 h-64 bg-red/10 border border-red/20 rounded-2xl shadow-xl rotate-x-[-15deg] rotate-y-[20deg] translate-z-[-30px] bottom-[-20px] right-[-12%] animate-[float-slow_8s_ease-in-out_infinite]">
+            <img src="https://images.unsplash.com/photo-1518386883878-e553e8971f46?w=400&q=80" 
+                 alt="CCTV" class="cover-img h-full w-full rounded-xl" 
+                 onerror="this.src='https://placehold.co/400x500/png?text=CCTV&font=inter'">
+          </div>
         </div>
-      </section>
+      </div>
+    </div>
+  </section>
 
-      <section class="section section-wrap" id="services">
-        <div class="section-heading">
+  <!-- Trust Strip -->
+  <section class="bg-navy border-b border-navy/40 py-10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
+        <div class="p-5 rounded-3xl glass-3d relative overflow-hidden group">
+          <div class="absolute top-0 right-0 p-2 opacity-10 group-hover:opacity-20 transition"><i class="fa-solid fa-user-shield text-4xl"></i></div>
+          <p class="text-xs text-slate-300 uppercase tracking-wider font-semibold mb-2">Security Guards</p>
+          <p class="text-lg font-bold text-white">500+ Deployed</p>
+        </div>
+        <div class="p-5 rounded-3xl glass-3d relative overflow-hidden group">
+          <div class="absolute top-0 right-0 p-2 opacity-10 group-hover:opacity-20 transition"><i class="fa-solid fa-clipboard-check text-4xl"></i></div>
+          <p class="text-xs text-slate-300 uppercase tracking-wider font-semibold mb-2">License</p>
+          <p class="text-lg font-bold text-white">PSARA Certified</p>
+        </div>
+        <div class="p-5 rounded-3xl glass-3d relative overflow-hidden group">
+          <div class="absolute top-0 right-0 p-2 opacity-10 group-hover:opacity-20 transition"><i class="fa-solid fa-clock text-4xl"></i></div>
+          <p class="text-xs text-slate-300 uppercase tracking-wider font-semibold mb-2">Availability</p>
+          <p class="text-lg font-bold text-white">24 / 7</p>
+        </div>
+        <div class="p-5 rounded-3xl glass-3d relative overflow-hidden group">
+          <div class="absolute top-0 right-0 p-2 opacity-10 group-hover:opacity-20 transition"><i class="fa-solid fa-indian-rupee-sign text-4xl"></i></div>
+          <p class="text-xs text-slate-300 uppercase tracking-wider font-semibold mb-2">Pricing</p>
+          <p class="text-lg font-bold text-white">Affordable</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="py-24 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-2 gap-16 items-center">
+        <div class="relative group">
+          <div class="img-wrapper rounded-3xl overflow-hidden shadow-2xl border border-slate-200 relative">
+            <img src="https://images.unsplash.com/photo-1590401438868-511bb387e651?w=800&q=80" 
+                 alt="Dhanvista Security Office" 
+                 class="cover-img h-full w-full"
+                 onerror="this.src='https://placehold.co/800x800/png?text=Security+Office&font=inter'">
+            <div class="absolute -inset-4 border-2 border-red rounded-[calc(1.5rem+8px)] -z-10 group-hover:rotate-12 transition duration-1000"></div>
+          </div>
+          <div class="absolute -bottom-10 -left-6 bg-white p-6 rounded-2xl shadow-xl border border-slate-100 flex items-center gap-4 animate-float">
+            <div class="w-14 h-14 bg-navy text-white rounded-2xl flex items-center justify-center">
+              <i class="fa-solid fa-building text-2xl"></i>
+            </div>
+            <div>
+              <p class="text-xs text-slate-500 uppercase tracking-wider font-semibold">Established</p>
+              <p class="text-lg font-bold text-navy">Serving Since 2023</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="space-y-6">
+          <h2 class="text-3xl md:text-4xl font-bold text-navy">About <span class="text-red">Dhanvista Security</span></h2>
+          <p class="text-slate-600 leading-relaxed">
+            धानविस्टा सिक्योरिटी दिल्ली एनसीआर की एक भरोसेमंद सिक्योरिटी मैनपावर प्रोवाइडर है। हम प्रशिक्षित, वेरिफाइड और लाइसेंस प्राप्त सुरक्षा गार्ड्स प्रदान करते हैं।
+          </p>
+          <p class="text-slate-600 leading-relaxed">
+            चाहे कॉरपोरेट ऑफिस हो, हाउसिंग सोसायटी, इवेंट या इंडस्ट्रियल साइट — हमारे पास हर ज़रूरत के लिए तैयार स्टाफ है। हम PSARA लाइसेंसधारी हैं और सभी गार्ड्स का बैकग्राउंड वेरिफिकेशन करवाते हैं।
+          </p>
+          <div class="grid grid-cols-2 gap-4 pt-6">
+            <div class="bg-slate-50 p-4 rounded-xl text-center">
+              <p class="text-xs text-slate-500 uppercase">Experience</p>
+              <p class="text-xl font-bold text-navy">2+ Years</p>
+            </div>
+            <div class="bg-slate-50 p-4 rounded-xl text-center">
+              <p class="text-xs text-slate-500 uppercase">Clients Served</p>
+              <p class="text-xl font-bold text-navy">100+</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section id="services" class="py-24 bg-slate-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-16">
+        <h2 class="text-3xl md:text-4xl font-bold text-navy mb-4">Our Security Services</h2>
+        <p class="text-slate-600 max-w-2xl mx-auto">ट्रेन्ड और वेरिफाइड सिक्योरिटी स्टाफ आपकी सुरक्षा के लिए तैयार.</p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7">
+        <!-- 1 Armed -->
+        <div class="bg-white p-8 rounded-3xl shadow-sm border border-slate-100 tilt-3d relative overflow-hidden group has-shine flex flex-col">
+          <div class="shine"></div>
+          <div class="card-depth bg-red/50"></div>
+          <div class="img-wrapper h-48 relative z-10">
+            <img src="https://images.unsplash.com/photo-1597566064265-07e7195deb6c?w=600&q=80" 
+                 alt="Armed Guards" class="cover-img h-full w-full"
+                 onerror="this.src='https://placehold.co/600x300/png?text=Armed+Guards&font=inter'">
+          </div>
+          <div class="p-6 flex flex-col">
+            <h3 class="text-xl font-bold text-navy mb-3">Armed Security Guards</h3>
+            <p class="text-sm text-slate-600 mb-5 flex-1">लाइसेंसधारी हथियाबंद गार्ड्स हाई रिस्क लोकेशन्स के लिए.</p>
+            <ul class="text-xs text-slate-500 space-y-2">
+              <li class="flex items-center gap-2"><i class="fa-solid fa-check text-red"></i> Licensed Arms</li>
+              <li class="flex items-center gap-2"><i class="fa-solid fa-check text-red"></i> Trained Personnel</li>
+              <li class="flex items-center gap-2"><i class="fa-solid fa-check text-red"></i> 24/7 Duty</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- 2 Unarmed -->
+        <div class="bg-white p-8 rounded-3xl shadow-sm border border-slate-100 tilt-3d relative overflow-hidden group has-shine flex flex-col">
+          <div class="shine"></div>
+          <div class="card-depth bg-blue/50"></div>
+          <div class="img-wrapper h-48 relative z-10">
+            <img src="https://images.unsplash.com/photo-1589023177326-05d2a0e0a9f7?w=600&q=80" 
+                 alt="Unarmed Guards" class="cover-img h-full w-full"
+                 onerror="this.src='https://placehold.co/600x300/png?text=Unarmed+Guards&font=inter'">
+          </div>
+          <div class="p-6 flex flex-col">
+            <h3 class="text-xl font-bold text-navy mb-3">Unarmed Security Guards</h3>
+            <p class="text-sm text-slate-600 mb-5 flex-1">ऑफिस, सोसायटी और दुकानों के लिए अनअर्म्ड गार्ड्स.</p>
+            <ul class="text-xs text-slate-500 space-y-2">
+              <li class="flex items-center gap-2"><i class="fa-solid fa-check text-emerald"></i> Verified Staff</li>
+              <li class="flex items-center gap-2"><i class="fa-solid fa-check text-emerald"></i> Uniformed</li>
+              <li class="flex items-center gap-2"><i class="fa-solid fa-check text-emerald"></i> Shift Based</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- 3 Event -->
+        <div class="bg-white p-8 rounded-3xl shadow-sm border border-slate-100 tilt-3d relative overflow-hidden group has-shine flex flex-col">
+          <div class="shine"></div>
+          <div class="card-depth bg-amber/50"></div>
+          <div class="img-wrapper h-48 relative z-10">
+            <img src="https://images.unsplash.com/photo-1518386883878-e553e8971f46?w=600&q=80" 
+                 alt="Event Security" class="cover-img h-full w-full"
+                 onerror="this.src='https://placehold.co/600x300/png?text=Event+Security&font=inter'">
+          </div>
+          <div class="p-6 flex flex-col">
+            <h3 class="text-xl font-bold text-navy mb-3">Event & Crowd Security</h3>
+            <p class="text-sm text-slate-600 mb-5 flex-1">शादी, कॉन्सर्ट, प्रदर्शनी और सार्वजनिक कार्यक्रमों के लिए भीड़ प्रबंधन.</p>
+            <ul class="text-xs text-slate-500 space-y-2">
+              <li class="flex items-center gap-2"><i class="fa-solid fa-check text-amber-600"></i> Crowd Control</li>
+              <li class="flex items-center gap-2"><i class="fa-solid fa-check text-amber-600"></i> Entry Management</li>
+              <li class="flex items-center gap-2"><i class="fa-solid fa-check text-amber-600"></i> Quick Deployment</li>
+            </ul>
+          </div>
+        </div>
+        <!-- 4 Corporate -->
+        <div class="bg-white p-8 rounded-3xl shadow-sm border border-slate-100 tilt-3d relative overflow-hidden group has-shine flex flex-col">
+          <div class="shine"></div>
+          <div class="card-depth bg-indigo/50"></div>
+          <div class="img-wrapper h-48 relative z-10">
+            <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?w=600&q=80" 
+                 alt="Corporate Security" class="cover-img h-full w-full"
+                 onerror="this.src='https://placehold.co/600x300/png?text=Corporate+Security&font=inter'">
+          </div>
+          <div class="p-6 flex flex-col">
+            <h3 class="text-xl font-bold text-navy mb-3">Corporate Office Security</h3>
+            <p class="text-sm text-slate-600 mb-5 flex-1">आईटी पार्क, बीपीओ और कॉरपोरेट ऑफिस के लिए प्रोफेशनल गार्ड्स.</p>
+            <ul class="text-xs text-slate-500 space-y-2">
+              <li class="flex items-center gap-2"><i class="fa-solid fa-check text-indigo-600"></i> Access Control</li>
+              <li class="flex items-center gap-2"><i class="fa-solid fa-check text-indigo-600"></i> Visitor Management</li>
+              <li class="flex items-center gap-2"><i class="fa-solid fa-check text-indigo-600"></i> CCTV Monitoring</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- 5 Bouncers -->
+        <div class="bg-white p-8 rounded-3xl shadow-sm border border-slate-100 tilt-3d relative overflow-hidden group has-shine flex flex-col">
+          <div class="shine"></div>
+          <div class="card-depth bg-purple/50"></div>
+          <div class="img-wrapper h-48 relative z-10">
+            <img src="https://images.unsplash.com/photo-1517337613472-5c2d648f7e0b?w=600&q=80" 
+                 alt="Bouncers" class="cover-img h-full w-full"
+                 onerror="this.src='https://placehold.co/600x300/png?text=Bouncers&font=inter'">
+          </div>
+          <div class="p-6 flex flex-col">
+            <h3 class="text-xl font-bold text-navy mb-3">Bouncers & Bodyguards</h3>
+            <p class="text-sm text-slate-600 mb-5 flex-1">वीवीआईपी, सेलिब्रिटी और नाइट क्लब के लिए बाउंसर सर्विस.</p>
+            <ul class="text-xs text-slate-500 space-y-2">
+              <li class="flex items-center gap-2"><i class="fa-solid fa-check text-purple-600"></i> Physically Fit</li>
+              <li class="flex items-center gap-2"><i class="fa-solid fa-check text-purple-600"></i> Trained</li>
+              <li class="flex items-center gap-2"><i class="fa-solid fa-check text-purple-600"></i> Discreet</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- 6 Industrial -->
+        <div class="bg-white p-8 rounded-3xl shadow-sm border border-slate-100 tilt-3d relative overflow-hidden group has-shine flex flex-col">
+          <div class="shine"></div>
+          <div class="card-depth bg-emerald/50"></div>
+          <div class="img-wrapper h-48 relative z-10">
+            <img src="https://images.unsplash.com/photo-1504168743482-6b994fb891f7?w=600&q=80" 
+                 alt="Industrial Security" class="cover-img h-full w-full"
+                 onerror="this.src='https://placehold.co/600x300/png?text=Industrial+Security&font=inter'">
+          </div>
+          <div class="p-6 flex flex-col">
+            <h3 class="text-xl font-bold text-navy mb-3">Industrial & Factory Security</h3>
+            <p class="text-sm text-slate-600 mb-5 flex-1">कारखाने, गोदाम और निर्माण स्थलों पर सुरक्षा और चोरी रोकथाम.</p>
+            <ul class="text-xs text-slate-500 space-y-2">
+              <li class="flex items-center gap-2"><i class="fa-solid fa-check text-emerald"></i> Perimeter Guarding</li>
+              <li class="flex items-center gap-2"><i class="fa-solid fa-check text-emerald"></i> Material Protection</li>
+              <li class="flex items-center gap-2"><i class="fa-solid fa-check text-emerald"></i> Night Patrol</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- License Section -->
+  <section id="license" class="py-24 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-16">
+        <h2 class="text-3xl md:text-4xl font-bold text-navy mb-4">License & Compliance</h2>
+        <p class="text-slate-600 max-w-2xl mx-auto">कानूनी रूप से पंजीकृत और सरकार द्वारा मान्यता प्राप्त.</p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <div class="bg-slate-50 p-8 rounded-3xl border border-slate-100 tilt-3d relative overflow-hidden group has-shine text-center">
+          <div class="shine"></div>
+          <div class="card-depth bg-navy/20"></div>
+          <div class="w-16 h-16 bg-navy text-white rounded-2xl flex items-center justify-center mx-auto mb-6">
+            <i class="fa-solid fa-id-card text-3xl"></i>
+          </div>
+          <h4 class="text-lg font-bold text-navy mb-3">PSARA License</h4>
+          <p class="text-sm text-slate-600">निजी सुरक्षा एजेंसी विनियमन अधिनियम के तहत पंजीकृत.</p>
+        </div>
+        <div class="bg-slate-50 p-8 rounded-3xl border border-slate-100 tilt-3d relative overflow-hidden group has-shine text-center">
+          <div class="shine"></div>
+          <div class="card-depth bg-red/20"></div>
+          <div class="w-16 h-16 bg-red text-white rounded-2xl flex items-center justify-center mx-auto mb-6">
+            <i class="fa-solid fa-user-shield text-3xl"></i>
+          </div>
+          <h4 class="text-lg font-bold text-navy mb-3">Guard Verification</h4>
+          <p class="text-sm text-slate-600">हर गार्ड का पुलिस वेरिफिकेशन और बैकग्राउंड चेक.</p>
+        </div>
+        <div class="bg-slate-50 p-8 rounded-3xl border border-slate-100 tilt-3d relative overflow-hidden group has-shine text-center">
+          <div class="shine"></div>
+          <div class="card-depth bg-emerald/20"></div>
+          <div class="w-16 h-16 bg-emerald text-white rounded-2xl flex items-center justify-center mx-auto mb-6">
+            <i class="fa-solid fa-gavel text-3xl"></i>
+          </div>
+          <h4 class="text-lg font-bold text-navy mb-3">Legal Documentation</h4>
+          <p class="text-sm text-slate-600">सहमति पत्र, बिलिंग और श्रम कानून अनुपालन.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="py-24 bg-slate-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-2 gap-14 items-start">
+        
+        <div class="space-y-7">
           <div>
-            <p class="eyebrow">SERVICE CAPABILITIES</p>
-            <h2>Manpower for essential<br />operations.</h2>
+            <h2 class="text-3xl font-bold text-navy mb-2">Get in Touch</h2>
+            <p class="text-slate-600">अपनी सुरक्षा ज़रूरतें हमें बताएं, फ्री कोटेशन लें.</p>
           </div>
-          <p class="section-description">
-            Workforce support for government and institutional organizations, planned around
-            role requirements, location, and contract scope.
-          </p>
-        </div>
 
-        <div class="service-grid">
-          <article class="service-card service-featured">
-            <div class="service-icon icon-institution" aria-hidden="true">
-              <svg viewBox="0 0 32 32" fill="none"><path d="M3 27h26M5 27V12l11-7 11 7v15M10 15h4v4h-4zm8 0h4v4h-4zM13 27v-5h6v5" /></svg>
+          <div class="img-wrapper rounded-3xl overflow-hidden shadow-xl border border-slate-200 h-64 relative">
+            <img src="https://images.unsplash.com/photo-1497215728101-856f4ea42174?w=700&q=80" 
+                 alt="Security Team" 
+                 class="cover-img h-full w-full"
+                 onerror="this.src='https://placehold.co/700x400/png?text=Security+Team&font=inter'">
+            <div class="absolute inset-0 bg-black/20"></div>
+            <div class="absolute bottom-6 left-6 text-white">
+              <h3 class="text-xl font-bold">Dhanvista Security</h3>
+              <p class="text-sm">Delhi NCR, India</p>
             </div>
-            <p class="card-index">01 / PUBLIC SECTOR</p>
-            <h3>Government manpower outsourcing</h3>
-            <p>Manpower support shaped around public-sector scope, role descriptions, and service requirements.</p>
-            <a href="#contact" class="card-link">Discuss your requirement <span aria-hidden="true">↗</span></a>
-          </article>
-          <article class="service-card">
-            <div class="service-icon icon-people" aria-hidden="true">
-              <svg viewBox="0 0 32 32" fill="none"><circle cx="12" cy="10" r="4" /><path d="M4.5 27v-3a7.5 7.5 0 0 1 15 0v3h-15Z" /><path d="M21 7a4 4 0 0 1 0 7.8M23 19a6 6 0 0 1 4.5 5.8V27h-4" /></svg>
-            </div>
-            <p class="card-index">02 / INSTITUTIONAL SUPPORT</p>
-            <h3>Institutional staffing</h3>
-            <p>Skilled and support teams for day-to-day operations across institutional environments.</p>
-            <a href="#contact" class="card-link">Plan a staffing requirement <span aria-hidden="true">↗</span></a>
-          </article>
-          <article class="service-card">
-            <div class="service-icon icon-facility" aria-hidden="true">
-              <svg viewBox="0 0 32 32" fill="none"><rect x="4" y="6" width="24" height="22" rx="3" /><path d="M10 3v6m12-6v6M4 13h24M10 19h4m-4 4h9" /></svg>
-            </div>
-            <p class="card-index">03 / FACILITY OPERATIONS</p>
-            <h3>Housekeeping &amp; facility teams</h3>
-            <p>Workforce support for housekeeping, upkeep, and related facility operations.</p>
-            <a href="#contact" class="card-link">Explore facility staffing <span aria-hidden="true">↗</span></a>
-          </article>
-        </div>
-      </section>
+          </div>
 
-      <section class="sector-section" id="sectors">
-        <div class="section-wrap sector-layout">
-          <div class="sector-copy">
-            <p class="eyebrow eyebrow-light">WHO WE SUPPORT</p>
-            <h2>Workforce for<br /><span>essential institutions.</span></h2>
-            <p>We focus on aligning manpower plans to the documented needs of government and institutional organizations.</p>
-            <a class="button button-light" href="#contact">Discuss your scope <span aria-hidden="true">↗</span></a>
-          </div>
-          <div class="sector-list">
-            <div class="sector-item"><span class="sector-number">01</span><span>Government departments</span><span class="sector-arrow" aria-hidden="true">↗</span></div>
-            <div class="sector-item"><span class="sector-number">02</span><span>Public-sector organizations</span><span class="sector-arrow" aria-hidden="true">↗</span></div>
-            <div class="sector-item"><span class="sector-number">03</span><span>Education &amp; research institutions</span><span class="sector-arrow" aria-hidden="true">↗</span></div>
-            <div class="sector-item"><span class="sector-number">04</span><span>Healthcare &amp; institutional campuses</span><span class="sector-arrow" aria-hidden="true">↗</span></div>
-          </div>
-        </div>
-      </section>
+          <div class="bg-white p-7 rounded-3xl border border-slate-100 shadow-sm space-y-5">
+            <div class="flex items-start gap-4">
+              <div class="w-11 h-11 bg-navy text-white rounded-2xl flex shrink-0 items-center justify-center">
+                <i class="fa-solid fa-user-tie"></i>
+              </div>
+              <div>
+                <p class="text-sm font-bold text-navy">Dhanvista Security</p>
+                <p class="text-sm text-slate-600">Proprietor: Security Services</p>
+              </div>
+            </div>
 
-      <section class="section section-wrap approach-section" id="approach">
-        <div class="section-heading">
-          <div>
-            <p class="eyebrow">HOW WE WORK</p>
-            <h2>A clear process.<br />From scope to service.</h2>
-          </div>
-          <p class="section-description">
-            From requirement intake through planning and coordination, we keep the work aligned
-            to documented scope and agreed terms.
-          </p>
-        </div>
-        <div class="approach-grid">
-          <article class="approach-step">
-            <span class="step-number">01</span>
-            <h3>Understand the requirement</h3>
-            <p>Share the tender or scope, work locations, role mix, and expected service period.</p>
-          </article>
-          <article class="approach-step">
-            <span class="step-number">02</span>
-            <h3>Plan the team</h3>
-            <p>Align role profiles, staffing numbers, shifts, and deployment schedules to the requirement.</p>
-          </article>
-          <article class="approach-step">
-            <span class="step-number">03</span>
-            <h3>Coordinate delivery</h3>
-            <p>Coordinate mobilisation and site communication against the agreed service plan.</p>
-          </article>
-        </div>
-      </section>
+            <div class="flex items-start gap-4">
+              <div class="w-11 h-11 bg-emerald text-white rounded-2xl flex shrink-0 items-center justify-center">
+                <i class="fa-solid fa-phone"></i>
+              </div>
+              <div>
+                <p class="text-sm font-bold text-slate-900">Phone / WhatsApp</p>
+                <p class="text-sm text-slate-600">
+                  <a href="tel:+918527993213" class="text-emerald hover:underline">+91 8527993213</a><br>
+                  <a href="tel:+918076154354" class="text-emerald hover:underline">+91 8076154354</a>
+                </p>
+              </div>
+            </div>
 
-      <section class="registration-section">
-        <div class="section-wrap registration-layout">
-          <div class="registration-heading">
-            <p class="eyebrow">BUSINESS &amp; REGISTRATION</p>
-            <h2>ZZZPlus, clearly identified.</h2>
-            <p>Business details for institutional and government enquiries.</p>
-          </div>
-          <div class="registration-grid">
-            <div class="registration-card">
-              <span>LEGAL STRUCTURE</span>
-              <strong>Registered partnership firm</strong>
+            <div class="flex items-start gap-4">
+              <div class="w-11 h-11 bg-red text-white rounded-2xl flex shrink-0 items-center justify-center">
+                <i class="fa-solid fa-envelope"></i>
+              </div>
+              <div>
+                <p class="text-sm font-bold text-slate-900">Email</p>
+                <p class="text-sm text-slate-600">
+                  <a href="mailto:dhanvistasecurity@gmail.com" class="text-red hover:underline">dhanvistasecurity@gmail.com</a>
+                </p>
+              </div>
             </div>
-            <div class="registration-card">
-              <span>BUSINESS BASE</span>
-              <strong>New Delhi, India</strong>
-            </div>
-            <div class="registration-card registration-gstin">
-              <span>GSTIN</span>
-              <strong>07AADFZ4150B1ZH</strong>
+
+            <div class="flex items-start gap-4">
+              <div class="w-11 h-11 bg-navy text-white rounded-2xl flex shrink-0 items-center justify-center">
+                <i class="fa-solid fa-location-dot"></i>
+              </div>
+              <div>
+                <p class="text-sm font-bold text-slate-900">Address</p>
+                <p class="text-sm text-slate-600">Delhi NCR, India</p>
+              </div>
             </div>
           </div>
         </div>
-      </section>
+        <div class="glass-dark p-8 md:p-11 rounded-3xl shadow-2xl relative overflow-hidden tilt-3d">
+          <div class="absolute top-0 left-0 w-full h-[2px] bg-gradient-to-r from-red via-navy to-amber"></div>
+          <h2 class="text-2xl md:text-3xl font-bold text-white mb-2">Send Requirement</h2>
+          <p class="text-slate-300 text-sm mb-8">अपनी सिक्योरिटी ज़रूरतें बताएं, हम तुरंत व्हाट्सएप पर जवाब देंगे.</p>
 
-      <section class="contact-section" id="contact">
-        <div class="section-wrap contact-layout">
-          <div class="contact-copy">
-            <p class="eyebrow eyebrow-light">LET'S TALK</p>
-            <h2>Discuss your manpower<br />requirement.</h2>
-            <p>Share the service scope, location, and timeline for a government or institutional requirement.</p>
-            <div class="contact-detail">
-              <span class="contact-detail-icon" aria-hidden="true">↗</span>
-              <span><small>NEW DELHI, INDIA</small><strong>Government &amp; institutional staffing</strong><a class="contact-email" href="mailto:Abhiks239@gmail.com">Abhiks239@gmail.com</a></span>
+          <form id="inquiryForm" class="space-y-5">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+              <div>
+                <label class="block text-xs font-semibold text-slate-400 uppercase tracking-wider mb-1.5">Full Name / Company</label>
+                <input type="text" id="name" required class="w-full bg-white/10 border border-white/20 rounded-xl px-4 py-3 text-white text-sm focus:outline-none focus:border-emerald transition placeholder-slate-500" placeholder="e.g. ABC Company">
+              </div>
+              <div>
+                <label class="block text-xs font-semibold text-slate-400 uppercase tracking-wider mb-1.5">Phone / WhatsApp</label>
+                <input type="tel" id="phone" required class="w-full bg-white/10 border border-white/20 rounded-xl px-4 py-3 text-white text-sm focus:outline-none focus:border-emerald transition placeholder-slate-500" placeholder="+91 98765 43210">
+              </div>
             </div>
-          </div>
-          <form class="contact-form" id="contact-form">
-            <div class="form-heading">
-              <h3>Share your requirement</h3>
-              <p>Prepare an enquiry for the ZZZPlus team.</p>
+
+            <div>
+              <label class="block text-xs font-semibold text-slate-400 uppercase tracking-wider mb-1.5">Service Required</label>
+              <select id="service" class="w-full bg-white/10 border border-white/20 rounded-xl px-4 py-3 text-white text-sm focus:outline-none focus:border-emerald transition">
+                <option value="Armed Guards">Armed Security Guards</option>
+                <option value="Unarmed Guards">Unarmed Security Guards</option>
+                <option value="Event Security">Event & Crowd Security</option>
+                <option value="Corporate Security">Corporate Office Security</option>
+                <option value="Bouncers">Bouncers & Bodyguards</option>
+                <option value="Industrial Security">Industrial & Factory Security</option>
+              </select>
             </div>
-            <label>
-              Your name
-              <input name="name" type="text" autocomplete="name" placeholder="e.g. Ananya Shah" required />
-            </label>
-            <div class="form-row">
-              <label>
-                Phone number
-                <input name="phone" type="tel" autocomplete="tel" placeholder="+91 98765 43210" required />
-              </label>
-              <label>
-                Manpower requirement
-                <select name="service" required>
-                  <option value="" selected disabled>Select a requirement</option>
-                  <option>Government manpower outsourcing</option>
-                  <option>Institutional staffing</option>
-                  <option>Housekeeping &amp; facility teams</option>
-                  <option>Other manpower requirement</option>
-                </select>
-              </label>
+
+            <div>
+              <label class="block text-xs font-semibold text-slate-400 uppercase tracking-wider mb-1.5">Number of Guards</label>
+              <input type="number" id="guards" class="w-full bg-white/10 border border-white/20 rounded-xl px-4 py-3 text-white text-sm focus:outline-none focus:border-emerald transition placeholder-slate-500" placeholder="e.g. 5">
             </div>
-            <label>
-              Requirement details <span class="optional">(optional)</span>
-              <textarea name="message" rows="3" placeholder="Tender / scope, location, team size, timeline..."></textarea>
-            </label>
-            <button class="button button-primary form-submit" type="submit">Prepare enquiry <span aria-hidden="true">↗</span></button>
-            <p class="form-feedback" id="form-feedback" role="status" aria-live="polite"></p>
-            <p class="form-note">This opens a prefilled email draft to Abhiks239@gmail.com. The site does not send or store enquiries.</p>
+
+            <div>
+              <label class="block text-xs font-semibold text-slate-400 uppercase tracking-wider mb-1.5">Requirement / Message</label>
+              <textarea id="message" rows="4" required class="w-full bg-white/10 border border-white/20 rounded-xl px-4 py-3 text-white text-sm focus:outline-none focus:border-emerald transition placeholder-slate-500" placeholder="Location, duration, special instructions..."></textarea>
+            </div>
+
+            <button type="submit" class="w-full bg-emerald text-white font-bold py-4 rounded-xl text-lg flex items-center justify-center gap-2 hover:bg-green-600 shadow-lg hover:shadow-emerald/50 transform hover:-translate-y-1 active:scale-95 transition-all">
+              <i class="fa-brands fa-whatsapp"></i> Send Inquiry via WhatsApp
+            </button>
           </form>
+          <p class="mt-5 text-xs text-slate-500 text-center">कोई बैकएंड नहीं — सीधे व्हाट्सएप पर खुलेगा.</p>
         </div>
-      </section>
-    </main>
+      </div>
+    </div>
+  </section>
 
-    <footer class="site-footer">
-      <div class="footer-main section-wrap">
-        <a class="brand brand-footer" href="index.html#home" aria-label="ZZZPlus home">
-          <span class="brand-mark" aria-hidden="true">
-            <svg viewBox="0 0 40 40" fill="none"><path d="M8 11h20L9 29h21" /><path d="M31 8v9m-4.5-4.5h9" /></svg>
-          </span>
-          <span class="brand-copy"><strong>ZZZPLUS</strong><span>GLOBAL MANPOWER SERVICES</span></span>
-        </a>
-        <p>Manpower support for government<br />and institutional requirements.</p>
-        <a class="footer-top" href="index.html#home">Back to top <span aria-hidden="true">↑</span></a>
+  <!-- Footer -->
+  <footer class="bg-navy text-white py-14 border-t border-navy/50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-4 gap-10 mb-12">
+        <div>
+          <div class="flex items-center gap-1.5 mb-5 cursor-pointer" onclick="location.href='#home'">
+            <span class="text-red font-extrabold text-lg">DHANVISTA</span>
+            <span class="text-white font-extrabold text-lg">SECURITY</span>
+          </div>
+          <p class="text-slate-400 text-sm leading-relaxed">Professional Security Manpower Services in Delhi NCR.</p>
+        </div>
+        <div>
+          <h4 class="font-bold text-white mb-5 text-xs uppercase tracking-wider">Quick Links</h4>
+          <ul class="space-y-3 text-slate-400 text-sm">
+            <li><a href="#home" class="hover:text-white transition">Home</a></li>
+            <li><a href="#about" class="hover:text-white transition">About Us</a></li>
+            <li><a href="#services" class="hover:text-white transition">Services</a></li>
+            <li><a href="#license" class="hover:text-white transition">License</a></li>
+            <li><a href="#contact" class="hover:text-white transition">Contact Us</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="font-bold text-white mb-5 text-xs uppercase tracking-wider">Compliance</h4>
+          <ul class="space-y-3 text-slate-400 text-sm break-all">
+            <li>PSARA Licensed Agency</li>
+            <li>Guard Police Verification</li>
+            <li>GST Registered</li>
+            <li>24/7 Support Available</li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="font-bold text-white mb-5 text-xs uppercase tracking-wider">Connect</h4>
+          <ul class="space-y-3 text-slate-400 text-sm">
+            <li><a href="https://wa.me/918527993213" target="_blank" class="flex items-center gap-2 hover:text-white transition"><i class="fa-brands fa-whatsapp text-emerald"></i> WhatsApp</a></li>
+            <li><a href="tel:+918527993213" class="hover:text-white transition"><i class="fa-solid fa-phone text-emerald"></i> +91 8527993213</a></li>
+            <li><a href="mailto:dhanvistasecurity@gmail.com" class="hover:text-white transition"><i class="fa-solid fa-envelope text-emerald"></i> Email</a></li>
+          </ul>
+        </div>
       </div>
-      <div class="footer-bottom section-wrap">
-        <span>© <span id="current-year"></span> ZZZPlus Global Manpower Services</span>
-        <span>New Delhi, India · Registered partnership firm</span>
+
+      <div class="border-t border-navy/40 pt-10 flex flex-col md:flex-row justify-between items-center gap-4 text-slate-500 text-xs">
+        <p>© 2024 Dhanvista Security. All rights reserved.</p>
+        <p>Delhi NCR, India</p>
       </div>
-    </footer>
-  </body>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp -->
+  <a href="https://wa.me/918527993213" target="_blank" class="fixed bottom-8 right-8 z-50 bg-emerald text-white p-5 rounded-full shadow-2xl hover:scale-110 active:scale-95 transition-all flex items-center gap-2 btn-3d">
+    <div class="w-10 h-10 bg-white/20 rounded-full flex items-center justify-center backdrop-blur">
+      <i class="fa-brands fa-whatsapp text-xl"></i>
+    </div>
+    <span class="hidden sm:block font-semibold text-sm">WhatsApp</span>
+  </a>
+
+  <script>
+    // Mobile Menu Toggle
+    const btn = document.getElementById('mobileMenuBtn');
+    const menu = document.getElementById('mobileMenu');
+    btn.addEventListener('click', () => menu.classList.toggle('hidden'));
+
+    // Smooth Scroll
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function(e) {
+        e.preventDefault();
+        const target = document.querySelector(this.getAttribute('href'));
+        if(target) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        menu.classList.add('hidden');
+      });
+    });
+
+    // 3D Tilt Effect
+    document.querySelectorAll('.tilt-3d').forEach(card => {
+      card.addEventListener('mousemove', e => {
+        const rect = card.getBoundingClientRect();
+        const x = e.clientX - rect.left;
+        const y = e.clientY - rect.top;
+        const centerX = rect.width / 2;
+        const centerY = rect.height / 2;
+        const rotateX = ((y - centerY) / centerY) * -8;
+        const rotateY = ((x - centerX) / centerX) * 8;
+        card.style.transform = `perspective(1000px) rotateX(${rotateX}deg) rotateY(${rotateY}deg) scale3d(1.02,1.02,1.02)`;
+      });
+      card.addEventListener('mouseleave', () => {
+        card.style.transform = `perspective(1000px) rotateX(0) rotateY(0) scale3d(1,1,1)`;
+      });
+    });
+
+    // Inquiry Form -> WhatsApp
+    document.getElementById('inquiryForm').addEventListener('submit', function (e) {
+      e.preventDefault();
+      const name = document.getElementById('name').value.trim();
+      const phone = document.getElementById('phone').value.trim();
+      const service = document.getElementById('service').value;
+      const guards = document.getElementById('guards').value.trim();
+      const message = document.getElementById('message').value.trim();
+
+      const text = `
+*New Security Inquiry - Dhanvista Security*
+
+*Name / Company:* ${name}
+*Phone / WhatsApp:* ${phone}
+*Service Required:* ${service}
+*Number of Guards:* ${guards}
+*Message:*
+${message}
+      `.trim();
+
+      const waUrl = `https://wa.me/918527993213?text=${encodeURIComponent(text)}`;
+      window.open(waUrl, '_blank');
+    });
+  </script>
+</body>
 </html>

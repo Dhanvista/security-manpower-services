@@ -10,8 +10,8 @@ https://dhanvista.github.io/security-manpower-services/
 
 - Responsive navigation and dedicated pages for services, sectors, approach, and contact
 - Service imagery and compressed homepage hero image
-- Direct phone, WhatsApp, and email links
-- Enquiry form that prepares an email draft without storing submitted information
+- Direct phone, WhatsApp order, and email links
+- Enquiry form that sends a prefilled email draft or WhatsApp message without storing submitted information
 - Business and GST registration details
 
 ## Business & Registration Details
@@ -39,7 +39,7 @@ https://dhanvista.github.io/security-manpower-services/
 
 ## Assets Folder
 
-Website imagery and the ZZZ Plus logo are stored in `assets/`. The homepage uses `assets/home-hero.jpg`, optimized from the supplied brand artwork.
+Website imagery and the ZZZ Plus logo are stored in `assets/`. The header uses an optimized transparent logo, and service cards use images selected for their subjects.
 
 ## Run locally
 
@@ -47,8 +47,8 @@ Open `index.html` in a browser. Google Fonts are loaded from Google Fonts when i
 
 ## Contact
 
-- WhatsApp: +91 8527993213, +91 8076154354
-- Email: Abhiks239@gmail.com
+- WhatsApp / Phone: +91 99102 56205
+- Email: ZZZPGMS@GMAIL.COM
 - Location: New Delhi, India
 
 ## Deployment

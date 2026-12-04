@@ -6,8 +6,8 @@
   --navy-soft: #1e293b;
   --green: #22c55e;
   --green-dark: #15803d;
-  --accent: #06b6d4;
-  --accent-glow: rgba(6, 182, 212, 0.5);
+  --accent: #a87614;
+  --accent-glow: rgba(168, 118, 20, 0.22);
   --paper: #f8fafc;
   --line: #e2e8f0;
   --gold: #f0b65f;
@@ -51,6 +51,7 @@
   -webkit-backdrop-filter: blur(20px) saturate(150%);
   border: 1px solid rgba(255, 255, 255, 0.15);
   box-shadow: var(--shadow-3d-strong);
+}
 .button {
   min-height: 50px;
   padding: 0 24px;
@@ -106,6 +107,7 @@
   font-size: 13px;
   font-weight: 700;
   color: #475569;
+}
 .blob {
   position: absolute;
   border-radius: 50%;
@@ -194,6 +196,7 @@ button, a { -webkit-tap-highlight-color: transparent; }
 }
 .nav-cta span { padding-left: 8px; color: var(--green-dark); }
 .menu-toggle { display: none; }
+.text-link {
   position: relative;
   display: inline-flex;
   align-items: center;
@@ -211,7 +214,6 @@ button, a { -webkit-tap-highlight-color: transparent; }
 .text-link:hover { color: var(--accent); }
 .text-link:hover::after { width: 100%; }
 .text-link span { padding-left: 6px; color: var(--accent); }
-}
 
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; scroll-padding-top: 90px; }
@@ -272,6 +274,7 @@ h1 span { color: var(--green-dark); }
 .service-photo-construction { object-position: center 42%; }
 .service-photo-workforce { object-position: center; }
 .service-photo-housekeeping { object-position: center 4%; }
+.service-photo-security { object-position: 88% 55%; }
 .approach-photo { display: grid; grid-template-columns: .9fr 1.1fr; align-items: center; gap: 60px; padding-block: 0 100px; }
 .approach-photo-copy h2 { margin-bottom: 16px; font-size: clamp(30px, 3.5vw, 40px); }
 .approach-photo-copy > p:not(.eyebrow) { max-width: 430px; color: var(--muted); font-size: 12px; line-height: 1.8; }
@@ -466,6 +469,77 @@ h2 { margin-bottom: 0; font-size: clamp(32px, 4vw, 45px); line-height: 1.2; lett
 
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; }
+}
+
+.hero-visual-home { min-height: 440px; }
+.home-photo-card {
+  position: relative;
+  z-index: 4;
+  width: min(100%, 560px);
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  border: 6px solid rgba(255, 255, 255, 0.92);
+  border-radius: 20px;
+  background: #e9edf0;
+  box-shadow: var(--shadow-3d-strong);
+  transform: rotate(1deg);
+  transition: transform 0.35s ease;
+}
+.home-photo-card:hover { transform: rotate(0) translateY(-4px); }
+.home-photo-card img { width: 100%; height: 100%; display: block; object-fit: cover; }
+.home-photo-card::after {
+  content: "";
+  position: absolute;
+  inset: 45% 0 0;
+  background: linear-gradient(transparent, rgba(15, 23, 42, 0.68));
+}
+.home-photo-caption {
+  position: absolute;
+  z-index: 1;
+  right: 18px;
+  bottom: 15px;
+  left: 18px;
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 12px;
+  color: #fff;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+.home-photo-caption span { color: #f3c76e; }
+.home-services-grid { grid-template-columns: repeat(3, 1fr); }
+.service-capability-grid { grid-template-columns: repeat(2, 1fr); }
+.home-service-card { padding-top: 0; }
+.home-service-card .service-photo {
+  width: calc(100% + 52px);
+  max-width: none;
+  height: 165px;
+  margin: 0 -26px 24px;
+  border-radius: 16px 16px 0 0;
+}
+.home-service-card .service-icon { margin-bottom: 18px; }
+.approach-photo-frame img { object-position: center 72%; }
+.home-next-step { padding-block: 84px; }
+.page-hero h1,
+.sector-copy h2,
+.contact-copy h2 {
+  background: none;
+  -webkit-text-fill-color: #fff;
+}
+.page-hero h1 span,
+.sector-copy h2 span { -webkit-text-fill-color: var(--accent); }
+@media (max-width: 900px) {
+  .home-services-grid { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 700px) {
+  .hero-visual-home { min-height: 320px; }
+  .home-photo-card { width: 94%; border-width: 4px; border-radius: 14px; }
+  .home-photo-caption { right: 12px; bottom: 10px; left: 12px; font-size: 8px; }
+  .home-services-grid { grid-template-columns: 1fr; }
+  .service-capability-grid { grid-template-columns: 1fr; }
 }
 .hero {
   min-height: 700px;

@@ -1,6 +1,6 @@
-# ZZZ Plus | Housekeeping & Manpower Services, New Delhi
+# ZZZ Plus | Global Manpower Services
 
-A fresh, attractive, light-themed website for ZZZ Plus — a New Delhi-based partnership firm specializing in housekeeping manpower, facility management, and government contract staffing.
+A responsive, multi-page website for ZZZ Plus, a New Delhi-based partnership firm offering manpower, housekeeping, facility, and security services.
 
 ## Public site
 
@@ -8,13 +8,11 @@ https://dhanvista.github.io/security-manpower-services/
 
 ## Features
 
-- 🎨 Fresh light-themed design with glow orbs, glass cards, and 3D tilt effects
-- 📱 Fully responsive (Tailwind CSS)
-- 🛡️ 3D tilt cards on hover for services and registration details
-- 📞 WhatsApp integration for instant inquiries
-- 🇬🇧 English language throughout
-- 📄 Business & GST registration details displayed
-- 🖼️ Custom ZZZ Plus logo (SVG) in assets folder
+- Responsive navigation and dedicated pages for services, sectors, approach, and contact
+- Service imagery and compressed homepage hero image
+- Direct phone, WhatsApp, and email links
+- Enquiry form that prepares an email draft without storing submitted information
+- Business and GST registration details
 
 ## Business & Registration Details
 
@@ -33,19 +31,19 @@ https://dhanvista.github.io/security-manpower-services/
 
 ## Pages
 
-- `index.html` — Single-page creative site (Home, About, Services, Why Choose Us, Registration, Contact)
+- `index.html` — Home and service overview
+- `services.html` — Manpower and facility services
+- `sectors.html` — Organizations and sectors served
+- `approach.html` — Service process and business registration
+- `contact.html` — Contact details and enquiry form
 
 ## Assets Folder
 
-Place your team photos here:
-- `assets/team-main.jpg` — Main hero image (full team outside building)
-- `assets/team-housekeeping.jpg` — Housekeeping staff image
-- `assets/team-indoor.jpg` — Indoor facility team image
-- `assets/zzz-logo.png` — Custom ZZZ Plus logo (your brand logo)
+Website imagery and the ZZZ Plus logo are stored in `assets/`. The homepage uses `assets/home-hero.jpg`, optimized from the supplied brand artwork.
 
 ## Run locally
 
-Open `index.html` in a browser. Uses Tailwind CSS (CDN) and FontAwesome (CDN) — requires internet for icons/styles.
+Open `index.html` in a browser. Google Fonts are loaded from Google Fonts when internet access is available.
 
 ## Contact
 

@@ -41,7 +41,7 @@ Place your team photos here:
 - `assets/team-main.jpg` — Main hero image (full team outside building)
 - `assets/team-housekeeping.jpg` — Housekeeping staff image
 - `assets/team-indoor.jpg` — Indoor facility team image
-- `assets/zzz-logo.svg` — Custom ZZZ Plus logo
+- `assets/zzz-logo.png` — Custom ZZZ Plus logo (your brand logo)
 
 ## Run locally
 
